@@ -1,0 +1,60 @@
+.video-container {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed);
+    border: 1px solid rgba(0, 119, 255, 0.3);
+}
+
+.video-container:hover {
+    box-shadow: var(--shadow-lg), 0 0 15px rgba(0, 229, 255, 0.3);
+    border-color: var(--primary-color);
+}
+
+#videoElement {
+    width: 100%;
+    border-radius: var(--border-radius);
+    background-color: #0a0e12;
+    display: block;
+    aspect-ratio: 16/9;
+    transition: all var(--transition-speed);
+}
+
+#canvasElement {
+    display: none;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(10, 14, 18, 0.9);
+    z-index: 2;
+}
+
+.video-overlay.hidden {
+    display: none;
+}
+
+.video-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--primary-color);
+    opacity: 0.8;
+}
+
+.placeholder-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+    opacity: 0.8;
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color);
+}

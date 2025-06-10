@@ -1,0 +1,65 @@
+:root {
+    /* Primary Colors */
+    --primary-color: #00e5ff; /* Cyan/turquoise from the Rize.gg logo */
+    --primary-light: #33eaff; /* Lighter cyan for hover states */
+    --primary-dark: #00b2cc; /* Darker cyan for backgrounds/gradients */
+    --accent-color: #00e5ff;           /* Electric blue */
+    --accent-dark: #00b8d4;
+    --secondary-color: #d500f9;        /* Magenta */
+    --secondary-dark: #aa00ff;
+    
+    /* Text Colors */
+    --text-primary: #ffffff;           /* Pure white for headings */
+    --text-secondary: #a0a7b7;         /* Lighter blue-gray for body text */
+    
+    /* Background Colors */
+    --divider-color: #1e2636;          /* Dark divider */
+    --surface-color: #111821;          /* Dark surface panels */
+    --surface-alt: #192231;            /* Slightly lighter panels */
+    --background-color: #080c13;       /* Very dark blue-black background */
+    
+    /* State Colors */
+    --error-color: #ff3d71;            /* Bright pink-red */
+    --warning-color: #ffaa00;          /* Amber */
+    --success-color: #3e57f4;          /* Mint green (same as primary) */
+    
+    /* Effects */
+    --transition-speed: 0.3s;          /* Smooth transitions */
+    --border-radius: 0px;              /* Sharp corners for main elements */
+    --border-radius-button: 0px;       /* Angular buttons */
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 255, 187, 0.2);
+    --shadow-md: 0 4px 10px rgba(0, 72, 255, 0.3);
+    --shadow-lg: 0 6px 20px rgba(0, 106, 255, 0.4);
+    
+    /* Typography */
+    --font-family: 'inherit'; /* Gaming-style fonts matching site */
+    --font-weight-normal: 400;
+    --font-weight-bold: 600;
+    --font-size-h1: 3.5rem;
+    --font-size-h2: 2.5rem;
+    --font-size-h3: 1.75rem;
+    --font-size-body: 1.125rem;
+    --font-size-small: 0.875rem;
+    --line-height-heading: 1.2;
+    --line-height-body: 1.5;
+    --letter-spacing-wide: 0.05em;
+    
+    /* Glow Effects */
+    --glow-primary: 0 0 10px rgba(0, 255, 187, 0.6), 0 0 20px rgba(0, 119, 255, 0.3);
+    --glow-accent: 0 0 10px rgba(0, 229, 255, 0.6), 0 0 20px rgba(0, 94, 255, 0.3);
+    --glow-secondary: 0 0 10px rgba(213, 0, 249, 0.6), 0 0 20px rgba(213, 0, 249, 0.3);
+    
+    /* Spacing Scale */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+    --space-xxl: 64px;
+    
+    /* Container Width */
+    --container-width: 1280px;
+    --container-padding: 24px;
+}

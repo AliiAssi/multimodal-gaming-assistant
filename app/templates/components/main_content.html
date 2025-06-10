@@ -1,0 +1,76 @@
+<div class="main-content">
+    <div class="card">
+        <div class="card-header">
+            <span><i class="material-icons-round">videocam</i> Screen Share View</span>
+            <div class="card-actions">
+                <select name="game_type" id="game-type" class="voice-name-select">
+                    <option value="0">Chess</option>
+                    <option value="1">Sports Games</option>
+                </select>
+                <select name="voice_name" id="voice-name" class="voice-name-select">
+                    <option value="0">Puck</option>
+                    <option value="1">Charon</option>
+                    <option value="2">Kore</option>
+                    <option value="3">Fenrir</option>
+                    <option value="4">Aoede</option>
+                    <option value="5">Leda</option>
+                    <option value="6">Orus</option>
+                    <option value="7">Zephyr</option>
+                </select>
+                <span id="captureStatus" class="capture-status">Ready</span>
+            </div>
+        </div>
+        <div class="card-content">
+            <div class="video-container">
+                <video id="videoElement" autoplay playsinline></video>
+                <canvas id="canvasElement"></canvas>
+                <div class="video-overlay">
+                    <div class="video-placeholder">
+                        <span class="material-icons-round placeholder-icon">desktop_windows</span>
+                        <span>Your screen appear here</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-panel">
+                <button id="startSessionBtn" class="btn btn-primary">
+                    <i class="material-icons-round">play_circle</i> Start Session
+                </button>
+                <button id="stopSessionBtn" class="btn btn-error" disabled>
+                    <i class="material-icons-round">stop_circle</i> End Session
+                </button>
+            </div>
+
+            <div class="status-panel">
+                <div class="status-header">
+                    <span class="material-icons-round">info</span>
+                    <span>Session Status</span>
+                </div>
+                <div class="status-row">
+                    <div class="status-label">Connection:</div>
+                    <div class="status-value">
+                        <span id="connectionStatus" class="status-indicator status-connecting">
+                            <span class="loading-spinner"></span>Initializing...
+                        </span>
+                    </div>
+                </div>
+                <div class="status-row">
+                    <div class="status-label">Microphone:</div>
+                    <div class="status-value">
+                        <span id="microphoneStatus" class="status-indicator status-disconnected">
+                            <span class="material-icons-round status-icon">mic_off</span>Not Active
+                        </span>
+                    </div>
+                </div>
+                <div class="status-row">
+                    <div class="status-label">Screen Share:</div>
+                    <div class="status-value">
+                        <span id="screenShareStatus" class="status-indicator status-disconnected">
+                            <span class="material-icons-round status-icon" style="width: 30px;">screen_share_off</span>Not Active
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

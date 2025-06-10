@@ -1,0 +1,8 @@
+flask
+flask-socketio
+google-generativeai
+python-socketio
+python-engineio
+gunicorn
+python-dotenv
+google-genai

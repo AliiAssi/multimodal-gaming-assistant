@@ -1,0 +1,78 @@
+# Codebase Structure Report
+
+_Generated from path: `C:\Users\Admin\Desktop\MyLiveStream`_
+
+- **./**
+    - .gitignore
+    - codebase_structure_report.md
+    - docker-compose.yaml
+    - Dockerfile
+    - generate_codebase_report.py
+    - nginx.conf
+    - README.md
+    - requirements.txt
+    - run.py
+    - **app/**
+        - .env
+        - .env.example
+        - config.py
+        - __init__.py
+        - **analysis/**
+            - chess.py
+            - sports.py
+            - __init__.py
+        - **gemini/**
+            - available_analyzers.py
+            - client.py
+            - gemini_config.py
+            - prompts.py
+            - session.py
+            - session_cleanup.py
+            - stream_tasks.py
+            - __init__.py
+        - **routes/**
+            - main.py
+            - __init__.py
+        - **socket/**
+            - events.py
+            - manager.py
+            - __init__.py
+        - **static/**
+            - **css/**
+                - animations.css
+                - layout.css
+                - styles.css
+                - variables.css
+                - **components/**
+                    - card.css
+                    - controls.css
+                    - features.css
+                    - footer.css
+                    - header.css
+                    - instructions.css
+                    - status.css
+                    - video.css
+            - **js/**
+                - audio-processor.js
+                - main.js
+                - media-capture.js
+                - pcm-processor.js
+                - socket-handler.js
+        - **templates/**
+            - index.html
+            - **components/**
+                - footer.html
+                - head.html
+                - header_card.html
+                - main_content.html
+                - sidebar.html
+    - **docs/**
+        - AI-Powered Game Assistant - Developer Documentation.pdf
+        - AI-Powered Game Assistant - Technical Documentation.pdf
+        - Chess Prompt Optimization Documentation.pdf
+        - **md/**
+            - Developer Documentation.md
+            - technical_documentation.md
+        - **visual explanation/**
+            - system_data_flow.png
+            - system_logic_flow.jpg

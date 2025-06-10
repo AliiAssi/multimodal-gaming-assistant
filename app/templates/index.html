@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+{% include 'components/head.html' %}
+
+<body>
+    <div class="app-container">
+        {% include 'components/header_card.html' %}
+
+        <div class="content-grid">
+            {% include 'components/main_content.html' %}
+            {% include 'components/sidebar.html' %}
+        </div>
+
+        {% include 'components/footer.html' %}
+    </div>
+
+    <script src="{{ url_for('static', filename='js/audio-processor.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/socket-handler.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/media-capture.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>

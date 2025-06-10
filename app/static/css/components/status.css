@@ -1,0 +1,159 @@
+.status-panel {
+    padding: 24px;
+    border-radius: var(--border-radius);
+    margin-top: 28px;
+    background-color: var(--surface-color);
+    border-left: 4px solid var(--primary-color);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed);
+    position: relative;
+    overflow: hidden;
+}
+
+.status-panel:hover {
+    box-shadow: var(--shadow-lg), 0 0 18px rgba(0, 229, 255, 0.4);
+    border-left-color: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+.status-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    text-shadow: 0 0 6px var(--primary-color);
+}
+
+.status-header .material-icons-round {
+    margin-right: 8px;
+    display: none; /* fixed 'display: hidden' */
+}
+
+.status-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--divider-color);
+    gap: 12px;
+}
+
+.status-row:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.status-label {
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+    width: 130px;
+    min-width: 120px;
+}
+
+.status-value {
+    flex: 1;
+    font-weight: 500;
+    color: var(--text-primary);
+    word-break: break-word;
+}
+
+.status-indicator {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+    background: var(--surface-elevated);
+    transition: all var(--transition-speed);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-icon {
+    font-size: 16px;
+    margin-right: 6px;
+}
+
+.capture-status {
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.status-ready {
+    background: linear-gradient(to right, var(--success-color), #00c853);
+    box-shadow: 0 0 12px rgba(0, 134, 230, 0.6);
+}
+
+.status-connecting {
+    background: linear-gradient(to right, var(--warning-color), #ff9100);
+    box-shadow: 0 0 12px rgba(255, 171, 0, 0.6);
+}
+
+.status-listening {
+    background: linear-gradient(to right, var(--accent-color), var(--accent-dark));
+    box-shadow: 0 0 12px rgba(15, 0, 230, 0.6);
+    animation: pulse 2s infinite;
+}
+
+.status-disconnected {
+    background: linear-gradient(to right, var(--error-color), #d50000);
+    box-shadow: 0 0 12px rgba(255, 23, 68, 0.6);
+}
+
+.status-analyzing {
+    background: linear-gradient(to right, var(--warning-color), #ff9100);
+    box-shadow: 0 0 12px rgba(255, 171, 0, 0.6);
+}
+
+.loading-spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(0, 21, 255, 0.2);
+    border-radius: 50%;
+    border-top-color: var(--primary-color);
+    animation: spin 1s linear infinite;
+    display: inline-block;
+    margin-right: 10px;
+    box-shadow: 0 0 10px rgba(0, 38, 255, 0.5);
+}
+
+.status-row .status-label {
+    flex: none; /* Prevent stretching */
+    width: auto; /* Let it size naturally */
+}
+
+.status-row .status-value {
+    flex: none; /* Prevent stretching */
+    margin-left: auto; /* Push to the right if needed */
+}
+
+/* Animation keyframes */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.9;
+    }
+}

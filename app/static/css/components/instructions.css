@@ -1,0 +1,48 @@
+.instructions-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.instructions-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--divider-color);
+    display: flex;
+    align-items: center;
+    transition: all var(--transition-speed);
+    cursor: pointer;
+    position: relative;
+}
+
+.instructions-list li:hover {
+    transform: translateX(6px);
+    color: var(--primary-color);
+    background-color: rgba(0, 229, 255, 0.05);
+}
+
+.instructions-list li:last-child {
+    border-bottom: none;
+}
+
+.instructions-list .material-icons {
+    margin-right: 12px;
+    color: var(--primary-color);
+    font-size: 24px;
+    text-shadow: 0 0 6px var(--primary-color);
+    flex-shrink: 0;
+}
+
+.instructions-list span {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-primary);
+    letter-spacing: 0.3px;
+}
+
+/* Optional: mobile touch feedback */
+@media (hover: none) {
+    .instructions-list li:active {
+        background-color: rgba(0, 229, 255, 0.1);
+        transform: scale(0.99);
+    }
+}

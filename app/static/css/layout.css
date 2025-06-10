@@ -1,0 +1,96 @@
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    line-height: var(--line-height-body);
+    overflow-x: hidden;
+    background-image: 
+        radial-gradient(circle at 30% 20%, rgba(0, 255, 187, 0.05) 0%, transparent 20%),
+        radial-gradient(circle at 70% 60%, rgba(213, 0, 249, 0.05) 0%, transparent 20%),
+        radial-gradient(circle at 50% 50%, rgba(0, 229, 255, 0.05) 0%, transparent 40%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M54 0L60 6V0h-6zM0 60h6L0 54v6zm0-6V0h6L0 6v48zm54 6h-6l6-6v6zM6 60v-6L0 60h6zM60 6V0h-6l6 6zm0 48L54 60h6v-6zm0-48h-6l6 6V6zM54 60v-6L60 60h-6zM30 0l6 6-6 6-6-6 6-6zm24 30l6 6-6 6-6-6 6-6zM6 30l6 6-6 6-6-6 6-6zM30 24l6 6-6 6-6-6 6-6zm0 12l6 6-6 6-6-6 6-6zm0 12l6 6-6 6-6-6 6-6zm-12-12l6 6-6 6-6-6 6-6zm0 12l6 6-6 6-6-6 6-6zm-12-12l6 6-6 6-6-6 6-6z' fill='%231e2636' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.app-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: var(--container-padding);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 36px;
+}
+
+.hero-section {
+    position: relative;
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-xxl);
+    display: flex;
+    align-items: center;
+    min-height: 600px;
+}
+
+.hero-content {
+    max-width: 600px;
+    z-index: 10;
+}
+
+.hero-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    max-width: 600px;
+    z-index: 5;
+}
+
+.section {
+    margin-bottom: var(--space-xxl);
+    position: relative;
+}
+
+.section-header {
+    margin-bottom: var(--space-lg);
+    position: relative;
+}
+
+.section-header::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+@media (min-width: 900px) {
+    .content-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+    
+    .hero-section {
+        min-height: 650px;
+    }
+}
+
+/* Tech Overlay Grid Pattern */
+.tech-grid-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(0, 255, 187, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 187, 0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.3;
+}

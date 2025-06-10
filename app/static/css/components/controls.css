@@ -1,0 +1,150 @@
+.control-panel {
+    text-align: center;
+    padding: 24px 12px;
+    background-color: #111720; /* Dark background color */
+    border-radius: 0px; /* Remove border radius for angular style */
+    margin-top: 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(126, 255, 245, 0.1);
+}
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 0px; /* Angular button style */
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    position: relative;
+    overflow: hidden;
+    /* Angular cut corner shape matching the screenshots */
+    clip-path: polygon(15% 0%, 100% 0%, 85% 100%, 0% 100%);
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0));
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.btn:hover::after {
+    opacity: 1;
+    background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+}
+
+.btn:active {
+    transform: translateY(2px);
+}
+
+.btn-primary {
+    /* Turquoise/mint color from screenshots */
+    background: #7EFFF5;
+    color: #000; /* Dark text on light background */
+    text-shadow: none;
+    box-shadow: 0 0 10px rgba(126, 255, 245, 0.3);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 15px rgba(126, 255, 245, 0.5);
+}
+
+.btn-primary:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(126, 255, 245, 0.4), 0 0 15px rgba(126, 255, 245, 0.6);
+}
+
+.btn-primary:disabled {
+    background: #3a3a3a;
+    color: rgba(255, 255, 255, 0.5);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.btn-error {
+    background: #ff4545;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 69, 69, 0.5);
+}
+
+.btn-error:hover {
+    box-shadow: 0 0 15px rgba(255, 69, 69, 0.7);
+}
+
+.btn-error:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 69, 69, 0.4), 0 0 15px rgba(255, 69, 69, 0.6);
+}
+
+.btn .material-icons {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.voice-name-select {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #7EFFF5;
+  border-radius: 0px; /* Angular style matching buttons */
+  background-color: rgba(17, 23, 32, 0.8);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  appearance: none;
+  cursor: pointer;
+  
+  background-image: linear-gradient(to bottom, rgba(126, 255, 245, 0.1), transparent);
+  background-repeat: no-repeat;
+  background-position: right 0.8rem center;
+  background-size: 1rem;
+  
+  box-shadow: 0 0 10px rgba(126, 255, 245, 0.2), inset 0 0 8px rgba(126, 255, 245, 0.1);
+  transition: all 0.3s;
+  margin-right: 15px;
+  position: relative;
+  overflow: hidden;
+  /* Angular cut corner shape matching the buttons */
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 92% 100%, 0 100%);
+}
+
+.voice-name-select::after {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  top: 0;
+  left: -50%;
+  background: linear-gradient(90deg, 
+      rgba(126, 255, 245, 0) 0%, 
+      rgba(126, 255, 245, 0.1) 50%, 
+      rgba(126, 255, 245, 0) 100%);
+  animation: shimmer 4s infinite linear;
+  pointer-events: none;
+}
+
+.voice-name-select:hover {
+  border-color: #a9fffa;
+  box-shadow: 0 0 15px rgba(126, 255, 245, 0.4), inset 0 0 10px rgba(126, 255, 245, 0.2);
+  transform: translateY(-2px);
+}
+
+.voice-name-select:focus {
+  outline: none;
+  border-color: #a9fffa;
+  box-shadow: 0 0 20px rgba(126, 255, 245, 0.5), inset 0 0 12px rgba(126, 255, 245, 0.3);
+} 
