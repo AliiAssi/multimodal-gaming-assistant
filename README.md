@@ -2,7 +2,9 @@
 
 **Real-time Multimodal Gaming Assistant powered by Google Gemini 2.0 Flash**
 
-A cutting-edge AI-powered gaming assistant that provides intelligent gameplay guidance through live audio and video stream analysis. Built with Flask, Socket.IO, and Google's Gemini 2.0 Flash API, this system delivers contextual coaching and strategic advice across multiple gaming genres with ultra-low latency.
+An assistant that watches your game through screen sharing, listens to you, and answers out loud with coaching advice. Built with Flask, Socket.IO and the Gemini 2.0 Flash Live API.
+
+I built it during my AI engineering internship at Fakker.AI (May to June 2025).
 
 [![Python](https://img.shields.io/badge/python-3.9+-green.svg)](https://python.org)
 [![Flask](https://img.shields.io/badge/flask-latest-red.svg)](https://flask.palletsprojects.com)
@@ -26,8 +28,6 @@ A cutting-edge AI-powered gaming assistant that provides intelligent gameplay gu
 - Context-aware tone adaptation (coaching vs competitive modes)
 
 ### ⚡ **Performance Optimized**
-- Average 150ms end-to-end response latency
-- Support for 50+ concurrent gaming sessions
 - Thread-based session isolation for scalability
 - Efficient WebSocket communication pipeline
 
@@ -94,8 +94,8 @@ app/
 ### 1. Clone & Setup Environment
 
 ```bash
-git clone https://github.com/larawehbe/ai-gaming.git
-cd ai-gaming
+git clone https://github.com/AliiAssi/multimodal-gaming-assistant.git
+cd multimodal-gaming-assistant
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -118,7 +118,7 @@ SUGGESTION_INTERVAL=30
 python run.py
 ```
 
-Navigate to `http://localhost:5000` to start your AI gaming session.
+Navigate to `http://localhost:5001` to start your AI gaming session.
 
 ---
 
@@ -179,7 +179,7 @@ VOICES = [
 ### Development
 ```bash
 python run.py
-# Runs on http://localhost:5000
+# Runs on http://localhost:5001
 ```
 
 ### Production Checklist
@@ -193,24 +193,8 @@ python run.py
 ### Docker Deployment
 ```bash
 docker build -t ai-gaming-assistant .
-docker run -p 5000:5000 --env-file .env ai-gaming-assistant
+docker run -p 5001:5001 --env-file .env ai-gaming-assistant
 ```
-
----
-
-## 🧪 Testing & Performance
-
-### Performance Metrics
-- **Concurrent Users**: Successfully tested with 50+ simultaneous sessions
-- **Response Latency**: Average 150ms end-to-end response time
-- **Cross-Genre Consistency**: Maintained coherent persona across game types
-- **Memory Efficiency**: Optimized session cleanup prevents memory leaks
-
-### Testing Strategy
-- **Integration Tests**: WebSocket communication flow validation
-- **Load Tests**: Concurrent session handling capacity
-- **Manual Tests**: Real-world gaming scenario validation
-- **Performance Tests**: Response latency and resource monitoring
 
 ---
 
@@ -262,16 +246,6 @@ class NewGameAnalyzer:
 
 ---
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on:
-- Code style and standards
-- Testing requirements
-- Pull request process
-- Issue reporting
-
----
-
 ## 📊 Technical Innovations
 
 ### Prompt Engineering Framework
@@ -303,9 +277,9 @@ Personality Selection system that adjusts coaching style based on gameplay scena
 ## 👨‍💻 Developer
 
 **Ali Assi**  
-*Data scientist and Web Developer*
+*Full Stack AI Engineer*
 
-- **Repository**: [GitHub](https://github.com/AliiAssi/)
+- [GitHub](https://github.com/AliiAssi) | [LinkedIn](https://www.linkedin.com/in/ali-assii/)
 
 ---
 
@@ -315,14 +289,3 @@ Personality Selection system that adjusts coaching style based on gameplay scena
 - Chess.com for educational content integration
 - Open source community for Flask and Socket.IO frameworks
 - Beta testers and gaming community feedback
-
----
-
-<div align="center">
-
-**Ready to elevate your gaming experience?**  
-[Get Started](https://github.com/larawehbe/ai-gaming)
-
-*Built with ❤️ for gamers, by gamers*
-
-</div>
